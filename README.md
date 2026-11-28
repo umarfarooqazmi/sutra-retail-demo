@@ -69,7 +69,7 @@ In `src/config/site.config.ts` → `features`:
 
 | Toggle | When `false` |
 |---|---|
-| `showPrices` | All prices (products and tailoring "from" prices) are hidden |
+| `showPrices` | All prices are hidden and replaced with "Price on request" (labels in `site.labels`). **Off in the demo.** |
 | `showLookbook` | Lookbook page, nav link and homepage lookbook teaser are removed; `/lookbook` redirects home |
 | `showTailoring` | Tailoring page, nav link and homepage tailoring section are removed |
 | `showFabricGuide` | Fabric Guide page, nav link and homepage craftsmanship section are removed |

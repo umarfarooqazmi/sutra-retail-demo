@@ -66,7 +66,7 @@ export const site = {
 
   /* ── Feature toggles ───────────────────────────────────────────────────── */
   features: <Record<FeatureKey, boolean>>{
-    showPrices: true,
+    showPrices: false,
     showLookbook: true,
     showTailoring: true,
     showFabricGuide: true,
@@ -114,7 +114,7 @@ export const site = {
   /** Tokens in {curly} braces are replaced at click time. */
   whatsapp: {
     general: 'Hello {brand}, I would like to know more about your collection.',
-    product: 'Hello {brand}, I am interested in the {product} ({category}). Is it available in my size?',
+    product: 'Hello {brand}, I am interested in the {product} ({category}). Could you share the price and whether it is available in my size?',
     lookbook: 'Hello {brand}, I saw the look "{look}" in your {season} lookbook. Could you tell me more?',
     storeVisit: 'Hello {brand}, I would like to book a store visit / personal styling session. My preferred day and time is: ',
     tailoring: 'Hello {brand}, I would like to book a fitting for {service}. When can I come in?',
@@ -344,6 +344,10 @@ export const site = {
 
   /** Small UI labels (kept here so no copy is hard-coded in components). */
   labels: {
+    priceOnRequest: 'Price on request',
+    enquirePrice: 'Pricing depends on fabric, embroidery and urgency — message us on WhatsApp for a quote.',
+    price: 'Price',
+    onRequest: 'On request',
     piece: 'piece',
     pieces: 'pieces',
     look: 'Look',

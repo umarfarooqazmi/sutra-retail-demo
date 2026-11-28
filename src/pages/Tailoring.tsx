@@ -45,12 +45,10 @@ export default function Tailoring() {
                       <dt className="text-[0.68rem] font-semibold uppercase tracking-[0.16em] muted">{t.turnaroundLabel}</dt>
                       <dd className="mt-1 font-semibold">{s.turnaround}</dd>
                     </div>
-                    {price && (
-                      <div>
-                        <dt className="text-[0.68rem] font-semibold uppercase tracking-[0.16em] muted">{t.priceLabel}</dt>
-                        <dd className="mt-1 font-heading text-xl text-primary">{price}</dd>
-                      </div>
-                    )}
+                    <div>
+                      <dt className="text-[0.68rem] font-semibold uppercase tracking-[0.16em] muted">{price ? t.priceLabel : site.labels.price}</dt>
+                      <dd className={`mt-1 font-heading text-primary ${price ? 'text-xl' : 'text-lg italic'}`}>{price ?? site.labels.onRequest}</dd>
+                    </div>
                   </dl>
                   <a href={waLink('tailoring', { service: s.whatsappLabel })} target="_blank" rel="noopener noreferrer" className="link-u mt-auto self-start pt-8 text-primary" aria-label={`${site.cta.bookFitting}: ${s.name}`} data-cta="whatsapp-tailoring">
                     <WhatsAppIcon className="size-4" />
@@ -60,7 +58,7 @@ export default function Tailoring() {
               );
             })}
           </ul>
-          {site.features.showPrices && <p className="mt-8 text-sm muted">{t.note}</p>}
+          <p className="mt-8 text-sm muted">{site.features.showPrices ? t.note : site.labels.enquirePrice}</p>
         </div>
       </section>
 

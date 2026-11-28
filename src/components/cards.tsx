@@ -22,7 +22,11 @@ export function ProductCard({ product }: { product: Product }) {
       <div className="flex flex-1 flex-col pt-5">
         <p className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] muted">{category}</p>
         <h3 className="mt-2 font-heading text-[1.55rem] leading-tight">{product.name}</h3>
-        {price && <p className="mt-1 font-heading text-xl text-primary">{price}</p>}
+        {price ? (
+          <p className="mt-1 font-heading text-xl text-primary">{price}</p>
+        ) : (
+          <p className="mt-1 font-heading text-lg italic text-primary">{site.labels.priceOnRequest}</p>
+        )}
         <p className="mt-2 text-[0.95rem] leading-relaxed muted">{product.description}</p>
         <a
           href={waLink('product', { product: product.name, category })}
